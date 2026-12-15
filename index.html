@@ -2,10 +2,50 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="refresh" content="0; url=portfolio.pdf" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Connor Kitchin – Engineering Portfolio</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #1f2328;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      .viewer {
+        width: 100%;
+        height: 100%;
+        border: none;
+        display: block;
+      }
+
+      .fallback {
+        color: #f0f6fc;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+
+      .fallback a {
+        color: #58a6ff;
+      }
+    </style>
   </head>
   <body>
-    <p>Opening portfolio… <a href="portfolio.pdf">View PDF</a></p>
+    <object
+      class="viewer"
+      data="portfolio.pdf#view=FitH"
+      type="application/pdf"
+    >
+      <div class="fallback">
+        <p>Your browser does not display embedded PDFs inline.</p>
+        <p>
+          <a href="portfolio.pdf">Open Connor Kitchin’s Engineering Portfolio (PDF)</a>
+        </p>
+      </div>
+    </object>
   </body>
 </html>
